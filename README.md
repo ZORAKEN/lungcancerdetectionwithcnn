@@ -184,8 +184,7 @@ The notebook was configured for Python 3 and GPU acceleration/Google Colab.
 
 This project is intended for **educational and research purposes only**. The model should not be used as a substitute for professional medical diagnosis or clinical decision-making.
 
-## 👤 Author
 
-**Your Name**
+
 
 If you found this project useful, consider ⭐ starring the repository!
